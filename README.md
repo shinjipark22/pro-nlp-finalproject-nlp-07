@@ -1,4 +1,11 @@
 # Mind Gym (마음의 헬스장)
+
+## 내 역할
+
+- Coach 모델 학습 스크립트를 구현했다. Unsloth로 Qwen2.5-14B-Instruct 4bit에 LoRA를 붙여 개입 여부 판단과 코칭 피드백을 함께 학습했다 (coach_train/train.py).
+- Coach 평가 스크립트를 구현했다. 학습 전 base 모델과 학습 후 v10 모델을 같은 데이터로 비교하고, 개입 판단은 accuracy로, 코칭 문장 품질은 LLM 심사 루브릭으로 측정했다 (coach_eval/).
+- AI 백엔드(ai 브랜치) README를 작성했다. Redis 세션 상태 관리, Coach → Persona → Supervisor 그래프 흐름, 노드별 역할을 정리했다.
+
 **대인관계 회복을 위한 AI 롤플레잉 코치**
 
 Mind Gym은 단순히 공감하거나 위로하는 챗봇이 아니라,  
